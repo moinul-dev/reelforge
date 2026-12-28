@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="360" viewBox="0 0 1280 360">
+  <rect width="1280" height="360" fill="#0a0c0a"/>
+  <circle cx="1180" cy="-60" r="260" fill="#A3E635" opacity="0.14"/>
+  <circle cx="60" cy="400" r="220" fill="#A3E635" opacity="0.10"/>
+  <!-- phone frame with play button -->
+  <g transform="translate(90,45)">
+    <rect x="0" y="0" width="152" height="270" rx="26" fill="#141814" stroke="#A3E635" stroke-width="5"/>
+    <rect x="16" y="30" width="120" height="16" rx="8" fill="#A3E635"/>
+    <rect x="16" y="62" width="120" height="92" rx="12" fill="#232a22"/>
+    <polygon points="62,86 62,130 100,108" fill="#A3E635"/>
+    <rect x="16" y="172" width="88" height="14" rx="7" fill="#e8efe4"/>
+    <rect x="16" y="198" width="120" height="34" rx="17" fill="#0a0c0a" stroke="#A3E635" stroke-width="3"/>
+    <rect x="34" y="210" width="84" height="10" rx="5" fill="#ffffff"/>
+  </g>
+  <text x="300" y="150" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="92" font-weight="bold" fill="#ffffff">Reel<tspan fill="#A3E635">Forge</tspan></text>
+  <text x="304" y="222" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="40" fill="#d8e2d4">Product link in. Promo reel out.</text>
+  <text x="304" y="282" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="27" fill="#9fb29a">Agent skills + ffmpeg renderer · 1080x1920 · $0 · no paid AI video generator</text>
+</svg>

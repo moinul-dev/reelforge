@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.venv/
+.DS_Store
+# User renders and voice takes (the demo reel in examples/ is kept)
+reel-*.mp4
+voice*.wav
+*.key
+.env
