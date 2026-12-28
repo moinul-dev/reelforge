@@ -1,0 +1,53 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  test-and-render:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install ffmpeg and Pillow
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg fonts-dejavu-core
+          python -m pip install --upgrade pip
+          python -m pip install Pillow
+
+      - name: Generate example screenshots
+        run: python examples/make_shots.py
+
+      - name: Run unit tests
+        run: python -m unittest discover -s tests -v
+
+      - name: Render smoke test (tiny config)
+        run: |
+          cat > /tmp/smoke-config.json <<'JSON'
+          {
+            "product": "TaskFlow",
+            "tagline": "Plan your day in seconds",
+            "url": "example.com/taskflow",
+            "brand_color": "#A3E635",
+            "platform": "youtube",
+            "music": true,
+            "segments": [
+              {
+                "screenshot": "examples/shots/shot1.png",
+                "headline": "Your day, planned in seconds",
+                "caption": "This is TaskFlow, planned in seconds.",
+                "seconds": 2
+              }
+            ]
+          }
+          JSON
+          python tools/render_reel.py /tmp/smoke-config.json -o /tmp/smoke.mp4
+          ffprobe -v error -show_entries stream=codec_type,width,height \
+            -show_entries format=duration -of default=noprint_wrappers=1 \
+            /tmp/smoke.mp4
