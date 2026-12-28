@@ -1,0 +1,232 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ReelForge — Product link in. Promo reel out.</title>
+<meta name="description" content="ReelForge is a free, open-source agent skill pack plus local renderer that turns a product URL or screenshots into a ready-to-post 1080x1920 promo Short/Reel: script, real screenshots, voice, word-synced captions, one platform CTA, thumbnail and caption pack. Rendered with ffmpeg + Pillow on your machine. $0, no paid AI video generator.">
+<link rel="canonical" href="https://reelforge.moinulstudio.xyz/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="ReelForge — Product link in. Promo reel out.">
+<meta property="og:description" content="9 agent skills + a local renderer. Script, real screenshots, voice, captions, one platform CTA. $0, open source.">
+<meta property="og:url" content="https://reelforge.moinulstudio.xyz/">
+<meta property="og:image" content="https://reelforge.moinulstudio.xyz/assets/frame1.webp">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#070a05">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%23070a05'/%3E%3Cpath d='M38 28 L74 50 L38 72 Z' fill='%23a3e635'/%3E%3C/svg%3E">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"ReelForge","applicationCategory":"DeveloperApplication","operatingSystem":"Windows, macOS, Linux","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"url":"https://reelforge.moinulstudio.xyz/","codeRepository":"https://github.com/moinul-dev/reelforge"}</script>
+<style>
+:root{--bg:#070a05;--panel:#0e130a;--line:#243017;--lime:#a3e635;--lime2:#d9f99d;--txt:#f2f7e8;--mut:#a9b894;--mono:ui-monospace,'JetBrains Mono',Menlo,Consolas,monospace}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--txt);font-family:Inter,system-ui,-apple-system,'Segoe UI',sans-serif;line-height:1.6;overflow-x:hidden}
+body::before{content:"";position:fixed;inset:0;background:radial-gradient(700px 420px at 85% -5%,rgba(163,230,53,.16),transparent 60%),radial-gradient(600px 500px at -10% 40%,rgba(163,230,53,.07),transparent 60%);pointer-events:none}
+.wrap{max-width:1120px;margin:0 auto;padding:0 22px;position:relative}
+a{color:var(--lime)}
+nav{display:flex;justify-content:space-between;align-items:center;padding:20px 0;font-family:var(--mono);font-size:14px}
+.logo{font-weight:800;font-size:20px;color:var(--txt);text-decoration:none;letter-spacing:-.02em}
+.logo b{color:var(--lime)}
+nav .links a{color:var(--mut);text-decoration:none;margin-left:22px}
+nav .links a:hover{color:var(--lime)}
+.hero{display:grid;grid-template-columns:1.05fr .95fr;gap:40px;align-items:center;padding:56px 0 30px}
+.hero>*,.steps>*,.skills>*,.demo>*{min-width:0}
+img{max-width:100%}
+.pill{display:inline-block;font-family:var(--mono);font-size:12px;letter-spacing:.14em;color:var(--lime);border:1px solid var(--line);border-radius:999px;padding:6px 14px;background:rgba(163,230,53,.06)}
+h1{font-size:clamp(44px,7vw,84px);line-height:.98;letter-spacing:-.035em;font-weight:900;margin:22px 0 18px}
+h1 .out{color:var(--lime);text-shadow:0 0 34px rgba(163,230,53,.45)}
+h1 .arr{color:var(--mut);font-weight:400}
+.sub{font-size:19px;color:var(--mut);max-width:560px}
+.sub b{color:var(--txt)}
+.cta{display:flex;gap:14px;flex-wrap:wrap;margin:30px 0 18px}
+.btn{background:var(--lime);color:#101604;font-weight:800;text-decoration:none;padding:15px 26px;border-radius:14px;font-size:16px;box-shadow:0 10px 34px rgba(163,230,53,.28)}
+.btn:hover{background:var(--lime2)}
+.btn.ghost{background:transparent;color:var(--txt);border:1px solid var(--line);box-shadow:none}
+.install{max-width:100%;font-family:var(--mono);font-size:13.5px;background:#0a0f06;border:1px solid var(--line);border-radius:12px;padding:14px 16px;color:var(--lime2);overflow-x:auto;white-space:pre}
+.install span{color:var(--mut)}
+.phones{display:flex;justify-content:center;gap:0;margin:0 -4%;padding:10px 0}
+.phone{width:40%;border:2px solid #2c3a1c;border-radius:26px;overflow:hidden;background:#000;box-shadow:0 30px 70px rgba(0,0,0,.65);flex:none}
+.phone img{width:100%;display:block;aspect-ratio:9/16;object-fit:cover}
+.phone.p1{transform:rotate(-6deg) translateY(16px);z-index:1;margin-right:-7%}
+.phone.p2{transform:rotate(0) scale(1.07);z-index:3;border-color:var(--lime)}
+.phone.p3{transform:rotate(6deg) translateY(16px);z-index:1;margin-left:-7%}
+.phones-cap{text-align:center;font-family:var(--mono);font-size:12px;color:var(--mut);margin-top:26px}
+.marquee{border-top:1px solid var(--line);border-bottom:1px solid var(--line);overflow:hidden;padding:13px 0;margin:44px 0 0;font-family:var(--mono);font-size:13px;letter-spacing:.18em;color:var(--mut);white-space:nowrap}
+.marquee div{display:inline-block;animation:scroll 26s linear infinite}
+.marquee b{color:var(--lime)}
+@keyframes scroll{to{transform:translateX(-50%)}}
+section{padding:74px 0 8px}
+.kicker{font-family:var(--mono);font-size:12px;letter-spacing:.2em;color:var(--lime)}
+h2{font-size:clamp(30px,4.4vw,46px);letter-spacing:-.03em;line-height:1.05;margin:12px 0 14px;font-weight:900}
+.lead{color:var(--mut);max-width:680px;font-size:17px}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:36px}
+.step{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:24px;position:relative}
+.step .n{font-family:var(--mono);font-size:44px;font-weight:900;color:transparent;-webkit-text-stroke:1.5px var(--lime);line-height:1}
+.step h3{margin:14px 0 8px;font-size:18px}
+.step p{color:var(--mut);font-size:15px}
+.step code{font-family:var(--mono);color:var(--lime2);font-size:13px}
+.skills{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:36px}
+.skill{background:linear-gradient(160deg,#101709,#0b1007);border:1px solid var(--line);border-radius:18px;padding:22px;transition:transform .18s,border-color .18s}
+.skill:hover{transform:translateY(-4px);border-color:var(--lime)}
+.skill .tag{font-family:var(--mono);font-size:12px;color:var(--lime);letter-spacing:.08em}
+.skill h3{font-size:19px;margin:8px 0 7px}
+.skill p{color:var(--mut);font-size:14.5px}
+.skill.master{grid-column:span 3;background:linear-gradient(120deg,rgba(163,230,53,.16),#0b1007 55%);border-color:var(--lime)}
+table{width:100%;border-collapse:collapse;margin-top:32px;background:var(--panel);border:1px solid var(--line);border-radius:18px;overflow:hidden}
+th,td{padding:16px 20px;text-align:left;border-bottom:1px solid var(--line);font-size:15.5px}
+th{font-family:var(--mono);font-size:12px;letter-spacing:.14em;color:var(--mut)}
+tr:last-child td{border-bottom:none}
+td .cta-word{font-family:var(--mono);font-weight:800;color:#101604;background:var(--lime);border-radius:8px;padding:3px 12px;letter-spacing:.06em}
+td.mut{color:var(--mut)}
+.demo{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:36px}
+.demo figure{background:var(--panel);border:1px solid var(--line);border-radius:20px;padding:16px;text-align:center}
+.demo img{width:100%;max-width:230px;border-radius:14px;aspect-ratio:9/16;object-fit:cover}
+.demo figcaption{font-family:var(--mono);font-size:12.5px;color:var(--mut);margin-top:13px}
+.demo figcaption b{color:var(--lime)}
+.limits{background:var(--panel);border:1px dashed #3a4d22;border-radius:18px;padding:28px;margin-top:34px}
+.limits li{color:var(--mut);margin:9px 0 9px 20px}
+.limits b{color:var(--txt)}
+.final{text-align:center;padding:90px 0 30px}
+.final h2{font-size:clamp(34px,5.4vw,58px)}
+footer{border-top:1px solid var(--line);padding:28px 0 40px;color:var(--mut);font-size:14px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;font-family:var(--mono)}
+@media(max-width:860px){.hero{grid-template-columns:1fr}.steps,.skills,.demo{grid-template-columns:1fr}.skill.master{grid-column:span 1}nav .links{display:none}}
+/* mobile-view-fix-batch1 */
+@media(max-width:640px){
+ .wrap{padding:0 18px}
+ .hero{padding:34px 0 22px;gap:34px}
+ h1{font-size:clamp(34px,10.5vw,44px)}
+ .sub{font-size:17px}
+ .pill{font-size:11px;letter-spacing:.08em}
+ .cta{gap:10px}
+ .btn{flex:1 1 100%;text-align:center;padding:14px 18px}
+ .install{font-size:12px;padding:12px}
+ .phones{margin:0;padding:6px 2px}
+ .phone{width:32%;border-radius:18px}
+ .phone.p1{transform:rotate(-4deg) translateY(8px);margin-right:-3%}
+ .phone.p2{transform:scale(1.05)}
+ .phone.p3{transform:rotate(4deg) translateY(8px);margin-left:-3%}
+ .phones-cap{font-size:10.5px;letter-spacing:.04em;margin-top:20px}
+ section{padding:52px 0 4px}
+ th,td{padding:11px 10px;font-size:13.5px;word-break:break-word}
+ td .cta-word{padding:3px 7px;font-size:12px}
+ .step,.skill,.limits{padding:20px}
+ .final{padding:60px 0 20px}
+ footer{flex-direction:column}
+ footer a{display:inline-block;padding:6px 0}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+<nav>
+  <a class="logo" href="#">Reel<b>Forge</b></a>
+  <div class="links"><a href="#how">How it works</a><a href="#skills">Skills</a><a href="#outro">One CTA</a><a href="https://github.com/moinul-dev/reelforge">GitHub ↗</a></div>
+</nav>
+
+<header class="hero">
+  <div>
+    <span class="pill">● FREE · OPEN SOURCE · $0 RENDER</span>
+    <h1>Product link in.<br><span class="arr">→</span> <span class="out">Promo reel out.</span></h1>
+    <p class="sub">Your agent already ships your product. ReelForge makes the <b>30-second video that shows it to the world</b> — script, real screenshots, voice, word-synced captions, one platform CTA, thumbnail and caption pack. Rendered locally with ffmpeg + Pillow. <b>No paid AI video generator.</b></p>
+    <div class="cta">
+      <a class="btn" href="https://github.com/moinul-dev/reelforge">Get it on GitHub ↗</a>
+      <a class="btn ghost" href="#how">See how it works</a>
+    </div>
+    <div class="install"><span># Claude Code — then just ask your agent</span>
+cp -r skills/* ~/.claude/skills/
+<span># “Use reelforge to make a 30s Instagram reel for my product at &lt;URL&gt;”</span></div>
+  </div>
+  <div>
+    <div class="phones">
+      <div class="phone p1"><img src="assets/frame1.webp" alt="ReelForge demo reel frame 1 — hook with real product screenshot" width="450" height="800"></div>
+      <div class="phone p2"><img src="assets/frame2.webp" alt="ReelForge demo reel frame 2 — product in action with captions" width="450" height="800"></div>
+      <div class="phone p3"><img src="assets/frame3.webp" alt="ReelForge demo reel frame 3 — benefit and call to action" width="450" height="800"></div>
+    </div>
+    <p class="phones-cap">REAL FRAMES · 1080×1920 · 30FPS · RENDERED BY REELFORGE ITSELF</p>
+  </div>
+</header>
+</div>
+
+<div class="marquee"><div>HOOK IN 2 SECONDS <b>✦</b> REAL SCREENSHOTS, NOT DRAWN CARDS <b>✦</b> WORD-SYNCED CAPTIONS <b>✦</b> ONE PLATFORM, ONE CTA <b>✦</b> YOUR VOICE, EXACTLY AS RECORDED <b>✦</b> $0 RENDER <b>✦</b> HOOK IN 2 SECONDS <b>✦</b> REAL SCREENSHOTS, NOT DRAWN CARDS <b>✦</b> WORD-SYNCED CAPTIONS <b>✦</b> ONE PLATFORM, ONE CTA <b>✦</b> YOUR VOICE, EXACTLY AS RECORDED <b>✦</b> $0 RENDER <b>✦</b>&nbsp;</div></div>
+
+<div class="wrap">
+<section id="how">
+  <span class="kicker">HOW IT WORKS</span>
+  <h2>Six steps. One command to your agent.</h2>
+  <p class="lead">ReelForge is not another AI. It is 9 skills that teach the agent you already have — Claude Code, Codex — how a promo reel that people actually watch is built, plus a renderer that enforces the rules.</p>
+  <div class="steps">
+    <div class="step"><div class="n">01</div><h3>Script first</h3><p>Hook inside 2 seconds, then problem → product → benefit → CTA, inside a strict word budget (~2.5 words/sec). <code>reel-script</code></p></div>
+    <div class="step"><div class="n">02</div><h3>Real screenshots</h3><p>One real screenshot per segment, privacy-cropped. Drawn placeholder cards make viewers think “AI made this” — real product sells. <code>reel-capture</code></p></div>
+    <div class="step"><div class="n">03</div><h3>Voice at $0</h3><p>Your own recording, used exactly as recorded — or free TTS (edge-tts / Piper), loudness-normalized. <code>reel-voice</code></p></div>
+    <div class="step"><div class="n">04</div><h3>Design + captions</h3><p>1080×1920 layout with platform safe zones, and 3–5 word caption chunks synced to the voice, because most viewers watch muted. <code>reel-design · reel-captions</code></p></div>
+    <div class="step"><div class="n">05</div><h3>One outro, one CTA</h3><p>A 2.5s outro card with exactly one call to action for the target platform. There is deliberately no option to stack CTAs. <code>reel-outro</code></p></div>
+    <div class="step"><div class="n">06</div><h3>Render + post pack</h3><p>Pillow frames + ffmpeg zoompan → MP4 and cover thumbnail, plus title, caption, hashtags and a posting checklist. <code>reel-thumbnail · reel-post</code></p></div>
+  </div>
+</section>
+
+<section id="skills">
+  <span class="kicker">THE PACK</span>
+  <h2>9 skills. One job each.</h2>
+  <p class="lead">Install the whole pack, or take only the skill you need. Each one carries the guardrails promo reels usually fail on.</p>
+  <div class="skills">
+    <div class="skill master"><span class="tag">MASTER</span><h3>reelforge</h3><p>The orchestrator: product URL or screenshots in, ready-to-post 1080×1920 Short/Reel out — routes the other eight skills in order and hands you the MP4, cover and post pack.</p></div>
+    <div class="skill"><span class="tag">SCRIPT</span><h3>reel-script</h3><p>15/30/45s scripts with the hook in the first 2 seconds and a word budget that fits the clock.</p></div>
+    <div class="skill"><span class="tag">CAPTURE</span><h3>reel-capture</h3><p>Shot list matched to script segments, capture settings, privacy cropping, rights checks.</p></div>
+    <div class="skill"><span class="tag">VOICE</span><h3>reel-voice</h3><p>Your recording untouched, or free TTS — pacing matched to segments, loudness normalized.</p></div>
+    <div class="skill"><span class="tag">DESIGN</span><h3>reel-design</h3><p>Headline hierarchy, screenshot framing, brand color, safe zones so app UI never covers text.</p></div>
+    <div class="skill"><span class="tag">CAPTIONS</span><h3>reel-captions</h3><p>Word-synced, high-contrast caption pills in the safe zone — readable with the sound off.</p></div>
+    <div class="skill"><span class="tag">OUTRO</span><h3>reel-outro</h3><p>Exactly one platform-specific CTA. Follow, subscribe <em>or</em> connect — never all three.</p></div>
+    <div class="skill"><span class="tag">COVER</span><h3>reel-thumbnail</h3><p>Real screenshot, maximum 3-word headline, readable at profile-grid size.</p></div>
+    <div class="skill"><span class="tag">POST</span><h3>reel-post</h3><p>Title, caption and hashtags per platform, plus the pre-post checklist and AI-voice disclosure.</p></div>
+  </div>
+</section>
+
+<section id="outro">
+  <span class="kicker">ONE PLATFORM, ONE CTA</span>
+  <h2>“Follow, subscribe and connect”<br>converts nobody.</h2>
+  <p class="lead">Every platform gets its own outro. The renderer enforces it — stacking CTAs is not a config option.</p>
+  <table>
+    <tr><th>PLATFORM</th><th>OUTRO CTA</th><th>WHY</th></tr>
+    <tr><td>Instagram Reels</td><td><span class="cta-word">FOLLOW</span></td><td class="mut">The follow button is one tap from the reel.</td></tr>
+    <tr><td>Facebook Reels</td><td><span class="cta-word">FOLLOW</span></td><td class="mut">Same audience, same single ask.</td></tr>
+    <tr><td>YouTube Shorts</td><td><span class="cta-word">SUBSCRIBE</span></td><td class="mut">Shorts viewers subscribe; they do not “follow”.</td></tr>
+    <tr><td>LinkedIn</td><td><span class="cta-word">CONNECT</span></td><td class="mut">Professional network, professional ask.</td></tr>
+  </table>
+</section>
+
+<section id="demo">
+  <span class="kicker">PROOF, NOT PROMISES</span>
+  <h2>The demo reel rendered itself.</h2>
+  <p class="lead">These frames come from <code style="font-family:var(--mono);color:var(--lime2)">examples/demo-reel.mp4</code> in the repo — 4 segments + outro, 18.5s, 1080×1920 at 30fps, verified with ffprobe. Clone it and render your own in one command.</p>
+  <div class="demo">
+    <figure><img src="assets/frame1.webp" alt="Demo reel frame 1 — the hook" loading="lazy" width="450" height="800"><figcaption><b>0–4s</b> · THE HOOK</figcaption></figure>
+    <figure><img src="assets/frame2.webp" alt="Demo reel frame 2 — product in action" loading="lazy" width="450" height="800"><figcaption><b>4–12s</b> · PRODUCT IN ACTION</figcaption></figure>
+    <figure><img src="assets/frame3.webp" alt="Demo reel frame 3 — benefit and outro" loading="lazy" width="450" height="800"><figcaption><b>12–18.5s</b> · BENEFIT + ONE CTA</figcaption></figure>
+  </div>
+  <div class="limits">
+    <h3 style="margin-bottom:6px">Honest limits</h3>
+    <ul>
+      <li><b>ReelForge is skills + a renderer, not an AI model.</b> The intelligence is your agent (Claude Code, Codex); rendering is ffmpeg + Pillow on your machine.</li>
+      <li><b>Demo screenshots are placeholders</b> labelled EXAMPLE — swap in real screenshots of your product; real screens are the whole point.</li>
+      <li><b>The music bed is synthesized</b>, not licensed stock music. Bring your own track if you want one, and respect each platform's music rules.</li>
+      <li><b>No view guarantee.</b> A hook, real screenshots and one CTA raise your odds; distribution is still the platform's call.</li>
+      <li><b>Requirements:</b> Python 3.10+, Pillow, ffmpeg/ffprobe on PATH. MIT licensed.</li>
+    </ul>
+  </div>
+</section>
+
+<div class="final">
+  <span class="kicker">FREE FOREVER · MIT</span>
+  <h2>Your product deserves<br>a <span style="color:var(--lime)">30-second story.</span></h2>
+  <div class="cta" style="justify-content:center">
+    <a class="btn" href="https://github.com/moinul-dev/reelforge">Star it on GitHub ↗</a>
+    <a class="btn ghost" href="https://moinulstudio.xyz">More from Moinul Studio</a>
+  </div>
+</div>
+
+<footer>
+  <span>ReelForge — built by Moinul Islam · <a href="https://moinulstudio.xyz">moinulstudio.xyz</a></span>
+  <span>MIT · <a href="https://github.com/moinul-dev/reelforge">github.com/moinul-dev/reelforge</a></span>
+</footer>
+</div>
+</body>
+</html>
