@@ -139,6 +139,7 @@ footer{border-top:1px solid var(--line);padding:24px 0 40px;color:var(--mut);fon
 :root[data-theme="light"] .btn:hover{background:#241a0e;border-color:#241a0e;color:#f3ead9}
 :root[data-theme="light"] .btn.ghost{color:var(--cream)}
 :root[data-theme="light"] .credit.master .tag{color:#ff9d85}
+.contact-btns{display:flex;gap:10px;flex-wrap:wrap;flex-basis:100%}.contact-btns a{border:2px solid var(--line);color:var(--cream);text-decoration:none;padding:10px 20px;font-weight:700}.contact-btns a.wa{background:var(--amber);border-color:var(--amber);color:var(--btnink)}.contact-btns a:hover{border-color:var(--amber);color:var(--amber)}.contact-btns a.wa:hover{background:var(--cream);border-color:var(--cream);color:#1c1305}
 </style>
 </head>
 <body>
@@ -252,6 +253,7 @@ cp -r skills/* ~/.claude/skills/
 <footer>
   <span>ReelForge — built by Moinul Islam · <a href="https://moinulstudio.xyz">moinulstudio.xyz</a></span>
   <span>MIT · <a href="https://github.com/moinul-dev/reelforge">github.com/moinul-dev/reelforge</a> · Privacy: no tracking, no cookies; only your light/dark choice is stored on this device. · <a href="mailto:hello@moinulstudio.xyz">hello@moinulstudio.xyz</a></span>
+  <span class="contact-btns"><a class="wa" href="https://wa.me/8801618043931?text=Hi%20Moinul%21%20I%20saw%20ReelForge%20and%20I%20have%20a%20question%20about%20it." target="_blank" rel="noopener">WhatsApp</a><!--email_off--><a class="" href="mailto:hello@moinulstudio.xyz?subject=Question%20about%20ReelForge&body=Hi%20Moinul%2C%0A%0AI%20saw%20ReelForge%20and%20I%20have%20a%20question%3A%0A%0A">Email</a><!--/email_off--></span>
 </footer>
 </div>
 <script>(function(){var b=document.getElementById("themeToggle");function label(){b.textContent=document.documentElement.dataset.theme==="dark"?"LIGHT":"DARK"}label();b.addEventListener("click",function(){var next=document.documentElement.dataset.theme==="dark"?"light":"dark";document.documentElement.dataset.theme=next;try{localStorage.setItem("theme",next)}catch(e){}label()})})();</script>
